@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "mocapdial_retarget"
+version = "1.1.0"
+name = "MocapDial Retarget"
+tagline = "Put motion from MocapDial and other skeletons on your character"
+maintainer = "Armen Ter-Oganezov <hello@teroxai.com>"
+type = "add-on"
+website = "https://mocapdial.app"
+tags = ["Animation", "Rigging"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Armen Ter-Oganezov"]
